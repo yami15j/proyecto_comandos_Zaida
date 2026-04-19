@@ -1,0 +1,89 @@
+    1  cd desktop
+    2  clear
+    3  mkdir proyecto_comandos
+    4  cd proyecto_comandos
+    5  mkdir documentos imagenes scripts
+    6  cd documentos
+    7  touch notas.txt
+    8  nano notas.txt
+    9  cp notas.txt ../scripts/backup_notas.txt
+   10  mv ..//scripts/backup_notas.txt ../imagenes/
+   11  touch resumen.txt
+   12  cat notas.txt > resumen.txt
+   13  echo "Esta linea fue agregada al final" [200~echo "Esta línea fue agregada al final del archivo." >> resumen.txt
+   14  echo "Esta linea fue agregada al final" > resumen.txt 
+   15  rm ..//imagenes/backup_notas.txt
+   16  rmdir ..//imagenes
+   17  cd ..
+   18  history | tail -30 > tarea-s1-zaida_jumbo.txt
+   19  README.md
+   20  touch README.md
+   21  nano README.md
+   22  cat Tarea1-Zaida_jumbo.txt
+   23  tarea-s1-zaida_jumbo.txt
+   24  nano tarea-s1-zaida_jumbo.txt
+   25  echo "Esta línea fue agregada al final" >> resumen.txt
+   26  [200~
+   27  jumboYami MINGW64 
+   28  $ mkdir proyecto_comandos
+   29  jumboYami MINGW64 
+   30  $ cd proyecto_comandos
+   31  jumboYami MINGW64 /proyecto_comandos
+   32  $ mkdir documentos imagenes scripts
+   33  jumboYami MINGW64 /proyecto_comandos
+   34  $ cd documentos
+   35  jumboYami MINGW64 /proyecto_comandos/documentos
+   36  $ touch notas.txt
+   37  jumboYami MINGW64 /proyecto_comandos/documentos
+   38  $ nano notas.txt
+   39  jumboYami MINGW64 /proyecto_comandos/documentos
+   40  $ cp notas.txt ../scripts/backup_notas.txt
+   41  jumboYami MINGW64 /proyecto_comandos/documentos
+   42  $ mv ..//scripts/backup_notas.txt ../imagenes/
+   43  jumboYami MINGW64 /proyecto_comandos/documentos
+   44  $ touch resumen.txt
+   45  jumboYami MINGW64 /proyecto_comandos/documentos
+   46  $ cat notas.txt > resumen.txt
+   47  jumboYami MINGW64 /proyecto_comandos/documentos
+   48  $ echo "Esta linea fue agregada al final" echo "Esta línea fue agregada al final del archivo." >> resumen.txt
+   49  jumboYami MINGW64 /proyecto_comandos/documentos
+   50  $ echo "Esta linea fue agregada al final" > resumen.txt
+   51  jumboYami MINGW64 /proyecto_comandos/documentos
+   52  $ rm ..//imagenes/backup_notas.txt
+   53  jumboYami MINGW64 /proyecto_comandos/documentos
+   54  $ rmdir ..//imagenes
+   55  jumboYami MINGW64 /proyecto_comandos/documentos
+   56  $ cd ..
+   57  jumboYami MINGW64 /proyecto_comandos
+   58  $ history | tail -30 > tarea-s1-zaida_jumbo.txt
+   59  jumboYami MINGW64 /proyecto_comandos
+   60  $ README.md
+   61  bash: README.md: command not found
+   62  jumboYami MINGW64 /proyecto_comandos
+   63  $ touch README.md
+   64  cd Desktop
+   65  cd /c/Users/jumbo/Desktop
+   66  cd /Users
+   67  ls /c/Users}
+   68  ls /c/Users
+   69  cd /c/Users/jumbo/Desktop
+   70  cd /c/Users/jumbo/OneDrive/Desktop
+   71  cd /c/Users/jumbo/OneDrive/Escritorio
+   72  cd dektop
+   73  mkdir proyecto_comandos
+   74  proyecto_comandos
+   75  cd proyecto_comandos
+   76  mkdir documentos imagenes scripts
+   77  cd documentos
+   78  cd documentos
+   79  touch notas.txt
+   80  nano notas.txt
+   81  cp notas.txt ../scripts/backup_notas.txt
+   82  mv ../scripts/backup_notas.txt ../imagenes/
+   83  touch resumen.txt
+   84  cat notas.txt > resumen.txt
+   85  echo "Nueva línea agregada al resumen." >> resumen.txt
+   86  rm ../imagenes/backup_notas.txt
+   87  cd ..
+   88  rmdir imagenes
+   89  history | tee Tarea1-ZaidaJumbo.txt

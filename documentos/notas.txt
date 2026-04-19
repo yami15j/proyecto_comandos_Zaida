@@ -1,0 +1,4 @@
+Linux es un Sistema Operativo.
+Estamos aprendiendo lo que son los comando basicos de linux se podria decir.
+La terminal es la funcicon principal para configurar los comandos para la creacion de archivos carpetas,etc.
+
